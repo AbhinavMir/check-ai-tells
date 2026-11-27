@@ -69,10 +69,3 @@ Rhythm and format
 For each case: quote the sentence, name the tell in a few words, and say why it does no work there.
 Group by kind. Then one line on the overall pattern (for example "every section uses the same four labels").
 If the user asks for fixes, give a rewrite under each quote.
-
-## Optional numbers
-
-For a long text or a folder, a count helps. Run:
-`python3 ~/.claude/skills/check-ai-tells/check.py PATH [--all]`
-It prints rule rates against human writing (about 6,000 human texts). Use it as a hint about what
-repeats, not as the answer. Your reading decides what counts.
